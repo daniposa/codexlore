@@ -10,3 +10,17 @@
     font-family: 'Archivo Black', sans-serif;
     width: 80%;
 }
+
+.SearchBar-button {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}

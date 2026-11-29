@@ -1,9 +1,10 @@
 import "./Body.css";
 
-function Body() {
+function Body({ personaje }) {
   return (
     <div className="Body">
-      <h1>Body</h1>
+      <h1>{personaje?.name || "No se encontró el personaje"}</h1>
+      <img src={personaje?.sprites?.front_default} alt={personaje?.name} />
     </div>
   );
 }
